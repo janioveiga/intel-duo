@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "intel-duo",
+  "displayName": "Intel Duo (Researcher + Critical Analyst)",
+  "version": "1.2.0",
+  "description": "Dupla de agentes para pesquisa profunda multi-fonte e análise crítica multi-domínio com Pre-Flight Intake, decisão automática de nível (N1–N7, subagentes a partir do N5), relatório de consumo e memória em disco.",
+  "suggestedPrompts": [
+    "Use o intel-orchestrator para investigar [tema] — faça o briefing prévio e defina o nível automaticamente",
+    "N3 direto: compare [A vs B] para [objetivo], restrições [X], e me dê veredito com Kill Criteria",
+    "Retome research/<slug>/STATE.md focando apenas no delta [nova variável]"
+  ],
+  "homepage": "https://github.com/janioveiga/intel-duo",
+  "repository": "https://github.com/janioveiga/intel-duo",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "critical-analysis",
+    "decision-making",
+    "multi-agent",
+    "token-efficiency",
+    "research-levels",
+    "pre-flight-intake"
+  ]
+}

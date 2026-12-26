@@ -1,0 +1,11 @@
+{
+  "intel-duo-state": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/session-state-hint.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}
